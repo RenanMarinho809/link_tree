@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router-dom";
 
 import Login from "./pages/login";
 import Networks from "./pages/networks";
+import Error from "./pages/error";
 
 import Private from "./routes/Private";
 import { Home } from "./pages/Home";
@@ -31,6 +32,10 @@ const router = createBrowserRouter([
         <Admin />
       </Private>
     ),
+  },
+  {
+    path: "*",
+    element: <Error />,
   },
 ]);
 
