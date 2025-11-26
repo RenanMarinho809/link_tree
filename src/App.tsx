@@ -1,9 +1,11 @@
 import { createBrowserRouter } from "react-router-dom";
-import Home from "./pages/Home";
+
 import Login from "./pages/login";
 import Networks from "./pages/networks";
-import Admin from "./pages/admin";
+
 import Private from "./routes/Private";
+import { Home } from "./pages/Home";
+import { Admin } from "./pages/admin";
 
 const router = createBrowserRouter([
   {
